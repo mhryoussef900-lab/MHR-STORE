@@ -1,0 +1,106 @@
+# ============================================================
+#  MHR STORE — DECAP CMS (NETLIFY CMS) CONFIGURATION
+#  This file defines the admin interface at /admin
+#  Login is handled by Netlify Identity + Git Gateway.
+#  See ADMIN-SETUP.md / HOW-TO-EDIT.md for step-by-step setup.
+# ============================================================
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/products"
+public_folder: "/images/products"
+
+collections:
+  - name: "products"
+    label: "Products"
+    label_singular: "Product"
+    description: "Add, edit or delete watches & accessories. Changes commit to js/products.json and redeploy the site automatically."
+
+    # Store products INSIDE js/products.json under the "products" key.
+    # The file_editor / data_file format keeps the rest of the file intact.
+    files:
+      - name: "catalog"
+        label: "Product Catalog"
+        file: "js/products.json"
+        fields:
+          - name: "products"
+            label: "Products"
+            label_singular: "Product"
+            widget: "list"
+            collapsed: false
+            summary: "{{name}} — {{price}} MAD"
+            fields:
+              - label: "ID (unique, short, no spaces — used in the URL)"
+                name: "id"
+                widget: "string"
+                required: true
+                hint: "Example: chrono-noir-gold. Lowercase, hyphens only."
+
+              - label: "Name"
+                name: "name"
+                widget: "string"
+                required: true
+                hint: "Example: Chrono Noir Gold"
+
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                required: true
+                default: "watch"
+                options:
+                  - { label: "Watch", value: "watch" }
+                  - { label: "Accessory", value: "accessory" }
+
+              - label: "Price (MAD)"
+                name: "price"
+                widget: "number"
+                required: true
+                value_type: "int"
+                min: 0
+                hint: "No currency symbol. Example: 1499"
+
+              - label: "Short description (shown on cards)"
+                name: "shortDescription"
+                widget: "string"
+                required: true
+                hint: "1–2 lines. Example: Matte black chronograph with gold accents."
+
+              - label: "Full description (shown on product page)"
+                name: "description"
+                widget: "text"
+                required: true
+                hint: "2–4 sentences describing materials, finish and movement."
+
+              - label: "Photos (upload JPG/PNG — first photo is the main one)"
+                name: "images"
+                widget: "list"
+                required: true
+                label_singular: "Photo"
+                field:
+                  { label: "Photo", name: "image", widget: "image", required: true }
+
+              - label: "In stock"
+                name: "inStock"
+                widget: "boolean"
+                required: true
+                default: true
+                hint: "OFF = shows 'Out of stock' badge and hides the order button."
+
+              - label: "Featured (show on homepage)"
+                name: "featured"
+                widget: "boolean"
+                required: false
+                default: false
+                hint: "ON = appears in Featured watches / accessories on the homepage."
+
+              - label: "Date added (YYYY-MM-DD — used for 'Newest first' sorting)"
+                name: "createdAt"
+                widget: "date"
+                required: false
+                format: "YYYY-MM-DD"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                default: "{{now}}"
+                hint: "Newer dates appear first in the shop."

@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Heritage Leather Bracelet â€” placeholder photo">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0.6" y2="1">
+<stop offset="0" stop-color="#12264f"/><stop offset="0.55" stop-color="#0B1B3A"/><stop offset="1" stop-color="#070d1d"/>
+</linearGradient>
+<radialGradient id="dialGrad" cx="0.38" cy="0.34" r="0.85">
+<stop offset="0" stop-color="#12264f"/><stop offset="1" stop-color="#0B1B3A"/>
+</radialGradient>
+<linearGradient id="caseGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#e6c877"/><stop offset="0.5" stop-color="#a97f2f"/><stop offset="1" stop-color="#e6c877"/>
+</linearGradient>
+<linearGradient id="strapGrad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#3d2410"/><stop offset="0.5" stop-color="#6e4525"/><stop offset="1" stop-color="#3d2410"/>
+</linearGradient>
+<radialGradient id="glowGrad" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#C9A24B" stop-opacity="0.30"/><stop offset="0.6" stop-color="#C9A24B" stop-opacity="0.10"/><stop offset="1" stop-color="#C9A24B" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="900" height="1100" fill="url(#bgGrad)"/>
+<circle cx="730" cy="210" r="185" fill="none" stroke="#C9A24B" stroke-opacity="0.35" stroke-width="1.5"/><circle cx="730" cy="210" r="150" fill="none" stroke="#C9A24B" stroke-opacity="0.15" stroke-width="1"/><rect x="-220" y="180" width="1340" height="150" fill="#ffffff" opacity="0.035" transform="rotate(-24 450 550)"/><circle cx="150" cy="940" r="4" fill="#C9A24B" opacity="0.7"/><circle cx="205" cy="975" r="3" fill="#C9A24B" opacity="0.5"/><circle cx="120" cy="895" r="2.5" fill="#C9A24B" opacity="0.4"/>
+<g transform="translate(440 565) rotate(-13)"><ellipse cx="0" cy="150" rx="380" ry="42" fill="#000000" opacity="0.35"/><rect x="-400" y="-84" width="800" height="168" rx="34" fill="url(#strapGrad)"/><line x1="-368" y1="-58" x2="230" y2="-58" stroke="#e8c98a" stroke-width="4" stroke-dasharray="14 10" opacity="0.9"/><line x1="-368" y1="58" x2="230" y2="58" stroke="#e8c98a" stroke-width="4" stroke-dasharray="14 10" opacity="0.9"/><circle cx="-310" cy="0" r="9" fill="#000000" opacity="0.55"/><circle cx="-248" cy="0" r="9" fill="#000000" opacity="0.55"/><circle cx="-186" cy="0" r="9" fill="#000000" opacity="0.55"/><circle cx="-124" cy="0" r="9" fill="#000000" opacity="0.55"/><rect x="222" y="-100" width="168" height="200" rx="20" fill="url(#caseGrad)" stroke="#00000040"/><rect x="238" y="-84" width="136" height="168" rx="14" fill="none" stroke="#0A0A0A" stroke-opacity="0.35" stroke-width="2"/><text x="306" y="12" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif" font-size="44" letter-spacing="3" fill="#141414">MHR</text><circle cx="306" cy="58" r="5" fill="#141414"/></g>
+<rect x="14" y="14" width="872" height="1072" fill="none" stroke="#C9A24B" stroke-opacity="0.20" stroke-width="1.5"/>
+</svg>

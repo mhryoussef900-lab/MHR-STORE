@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Collection — MHR Store Morocco</title>
+  <meta name="description" content="Browse all luxury watches and accessories at MHR Store Morocco. Filter by category, price, or search. Order instantly on WhatsApp with cash on delivery.">
+  <meta name="theme-color" content="#0B1B3A">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shop Collection — MHR Store">
+  <meta property="og:description" content="All watches & accessories in stock. Order in one tap on WhatsApp. Cash on delivery.">
+  <meta property="og:image" content="images/og-image.svg">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="header scrolled">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="MHR Store Home">
+        MHR Store <span class="logo-dot"></span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-i18n="nav_home">Home</a>
+        <a href="shop.html" class="nav-link active" data-i18n="nav_shop">Shop</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/212722054367" class="btn-icon js-whatsapp-link" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+          <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793 0-.853.448-1.273.607-1.446.159-.173.346-.217.462-.217.116 0 .231.002.332.006.107.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.101-.18.211-.077.387.103.176.458.756.983 1.224.674.602 1.243.788 1.417.874.174.087.275.072.376-.043.101-.116.433-.506.549-.679.116-.173.231-.144.39-.087.159.058 1.011.477 1.184.564.173.087.289.13.332.202.043.073.043.42-.101.825z"/></svg>
+        </a>
+
+        <!-- Language switcher -->
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <a href="#" class="lang-switcher-link" data-lang="en">EN</a>
+          <a href="#" class="lang-switcher-link" data-lang="fr">FR</a>
+          <a href="#" class="lang-switcher-link" data-lang="ar">AR</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="section" style="padding-top: calc(var(--header-height) + 40px);">
+    <div class="container">
+
+      <!-- Page Header -->
+      <div class="section-header">
+        <span class="kicker reveal">Catalog</span>
+        <h1 class="reveal" data-i18n="shop_title">Shop Collection</h1>
+        <p class="section-lead reveal" data-i18n="shop_sub">All watches and accessories. Tap a product to see photos and order on WhatsApp.</p>
+      </div>
+
+      <!-- Controls: Category Tabs, Search, Sort -->
+      <div class="shop-controls reveal">
+        <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Product Category Filter">
+          <button class="filter-btn active" data-cat="all" role="tab" data-i18n="filter_all">All</button>
+          <button class="filter-btn" data-cat="watch" role="tab" data-i18n="filter_watches">Watches</button>
+          <button class="filter-btn" data-cat="accessory" role="tab" data-i18n="filter_accessories">Accessories</button>
+        </div>
+
+        <div class="shop-search-sort">
+          <div class="search-box">
+            <svg class="search-icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input type="text" id="shop-search" class="search-input" placeholder="Search a watch, accessory…" data-i18n-placeholder="search_placeholder" aria-label="Search products">
+          </div>
+
+          <div class="sort-select-wrap">
+            <select id="shop-sort" class="sort-select" aria-label="Sort products">
+              <option value="newest" data-i18n="sort_newest">Newest first</option>
+              <option value="price-asc" data-i18n="sort_price_asc">Price: low to high</option>
+              <option value="price-desc" data-i18n="sort_price_desc">Price: high to low</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="shop-grid" class="product-grid stagger-parent">
+        <!-- Rendered dynamically -->
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">MHR Store <span class="logo-dot"></span></a>
+        <div class="footer-tagline" data-i18n="footer_tagline">Watches & accessories — Morocco</div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 MHR Store. <span data-i18n="footer_rights">All rights reserved.</span></div>
+        <div class="footer-cod-badge" data-i18n="footer_cod">
+          Cash on delivery · Original quality · Fast delivery
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
