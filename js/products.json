@@ -1,0 +1,228 @@
+{
+  "products": [
+    {
+      "id": "chrono-noir-gold",
+      "name": "Chrono Noir Gold",
+      "category": "watch",
+      "price": 1499,
+      "shortDescription": "Matte black chronograph with gold accents and a genuine leather strap.",
+      "description": "A bold chronograph built for evenings that matter. Matte black steel case, brushed gold markers, and a soft genuine-leather strap that ages beautifully. Water resistant to 50m with a Japanese quartz movement.",
+      "localized": {
+        "fr": {
+          "name": "Chrono Noir Gold",
+          "shortDescription": "Chronographe noir mat aux accents dorés et bracelet en cuir véritable.",
+          "description": "Un chronographe audacieux, pensé pour les soirées qui comptent. Boîtier en acier noir mat, index dorés brossés et bracelet souple en cuir véritable qui embellit avec le temps. Étanche à 50 m, mouvement quartz japonais."
+        },
+        "ar": {
+          "name": "كرونو نوار جولد",
+          "shortDescription": "كرونوغراف أسود مطفي مع لمسات ذهبية وحزام جلد أصلي.",
+          "description": "كرونوغراف جريء، مصمم للسهرات المهمة. علبة فولاذية سوداء مطفية، مؤشرات ذهبية مصقولة، وحزام جلد أصلي ناعم يزداد جمالاً مع الوقت. مقاوم للماء حتى 50 متر، مع حركة كوارتز يابانية."
+        }
+      },
+      "images": [
+        "images/products/watch-chrono-noir-1.svg",
+        "images/products/watch-chrono-noir-2.svg",
+        "images/products/watch-chrono-noir-3.svg"
+      ],
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2026-01-10"
+    },
+    {
+      "id": "royale-bleue",
+      "name": "Royale Bleue",
+      "category": "watch",
+      "price": 1799,
+      "shortDescription": "Deep navy dial, polished steel case and a slim automatic movement.",
+      "description": "Our signature navy dress watch. A sunburst Royale Bleue dial in a polished 40mm case, paired with a mesh steel bracelet. Automatic movement with exhibition case back — quiet, precise, unmistakably elegant.",
+      "localized": {
+        "fr": {
+          "name": "Royale Bleue",
+          "shortDescription": "Cadran bleu nuit profond, boîtier en acier poli et mouvement automatique fin.",
+          "description": "Notre montre habillée signature bleu marine. Cadran bleu nuit sunburst dans un boîtier poli de 40 mm, associé à un bracelet milanais en acier. Mouvement automatique à fond saphir — silencieux, précis, indéniablement élégant."
+        },
+        "ar": {
+          "name": "رويال بلو",
+          "shortDescription": "ميناء أزرق ملكي عميق، علبة فولاذية مصقولة وحركة أوتوماتيكية رفيعة.",
+          "description": "ساعتنا الأنيقة المميزة باللون الكحلي. ميناء أزرق ملكي متلألئ في علبة مصقولة بقطر 40 مم، مع سوار شبكي فولاذي. حركة أوتوماتيكية مع ظهر زجاجي — هادئة ودقيقة وأنيقة بلا منازع."
+        }
+      },
+      "images": [
+        "images/products/watch-royale-bleue-1.svg",
+        "images/products/watch-royale-bleue-2.svg",
+        "images/products/watch-royale-bleue-3.svg"
+      ],
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2026-01-08"
+    },
+    {
+      "id": "heritage-gold-36",
+      "name": "Heritage Gold 36",
+      "category": "watch",
+      "price": 1299,
+      "shortDescription": "Warm gold-tone case with an ivory dial and crocodile-pattern strap.",
+      "description": "A classic 36mm silhouette in warm gold tone. Ivory dial, applied gold indexes and a crocodile-pattern leather strap. Slim enough for a shirt cuff, present enough for a suit.",
+      "images": [
+        "images/products/watch-heritage-gold-1.svg",
+        "images/products/watch-heritage-gold-2.svg",
+        "images/products/watch-heritage-gold-3.svg"
+      ],
+      "localized": {
+        "fr": {
+          "name": "Heritage Gold 36",
+          "shortDescription": "Boîtier doré chaud, cadran ivoire et bracelet cuir façon crocodile.",
+          "description": "Un classique de 36 mm au boîtier doré chaleureux. Cadran ivoire, index dorés appliqués et bracelet en cuir façon crocodile. Assez fine pour une manchette, assez présente pour un costume."
+        },
+        "ar": {
+          "name": "هيريتاج جولد 36",
+          "shortDescription": "علبة ذهبية دافئة، ميناء عاجي وحزام جلد بنقشة التمساح.",
+          "description": "قطعة كلاسيكية بقطر 36 مم وبلون ذهبي دافئ. ميناء عاجي، مؤشرات ذهبية بارزة وحزام جلد بنقشة التمساح. رفيعة بما يكفي تحت القميص، وحاضرة بما يكفي مع البدلة."
+        }
+      },
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2026-01-05"
+    },
+    {
+      "id": "sahara-squelette",
+      "name": "Sahara Squelette",
+      "category": "watch",
+      "price": 2199,
+      "shortDescription": "Open-heart skeleton dial in brushed steel with a tan suede strap.",
+      "description": "An open-heart skeleton showing the movement at work. Brushed steel case, warm tan suede strap and hand-finished bridges. For customers who appreciate mechanical detail.",
+      "images": [
+        "images/products/watch-sahara-squelette-1.svg",
+        "images/products/watch-sahara-squelette-2.svg",
+        "images/products/watch-sahara-squelette-3.svg"
+      ],
+      "localized": {
+        "fr": {
+          "name": "Sahara Squelette",
+          "shortDescription": "Cadran squelette cœur ouvert en acier brossé, bracelet suède camel.",
+          "description": "Un squelette cœur ouvert qui révèle le mouvement au travail. Boîtier en acier brossé, bracelet en suède camel et ponts finis main. Pour les amateurs de belle mécanique."
+        },
+        "ar": {
+          "name": "صحراء سكوليت",
+          "shortDescription": "ميناء هيكلي مفتوح القلب من فولاذ مصقول وحزام شمواه بني.",
+          "description": "ساعة هيكلية بقلب مفتوح تُظهر الحركة أثناء العمل. علبة فولاذية مصقولة، حزام شمواه بني دافئ وجسور بتشطيب يدوي. لمن يقدّر التفاصيل الميكانيكية."
+        }
+      },
+      "inStock": true,
+      "featured": false,
+      "createdAt": "2025-12-28"
+    },
+    {
+      "id": "minuit-silver",
+      "name": "Minuit Silver",
+      "category": "watch",
+      "price": 999,
+      "shortDescription": "Minimal silver case, midnight-black dial and slim steel bracelet.",
+      "description": "Less, but better. A 38mm silver case, clean midnight dial with no clutter, and a slim link bracelet. The everyday watch that goes with absolutely everything.",
+      "images": [
+        "images/products/watch-minuit-silver-1.svg",
+        "images/products/watch-minuit-silver-2.svg",
+        "images/products/watch-minuit-silver-3.svg"
+      ],
+      "localized": {
+        "fr": {
+          "name": "Minuit Silver",
+          "shortDescription": "Boîtier argenté minimaliste, cadran noir minuit et fin bracelet acier.",
+          "description": "Moins, mais mieux. Un boîtier argenté de 38 mm, un cadran noir minuit épuré sans fioritures, et un fin bracelet à maillons. La montre de tous les jours qui va avec tout."
+        },
+        "ar": {
+          "name": "مينوي سيلفر",
+          "shortDescription": "علبة فضية بسيطة، ميناء أسود منتصف الليل وسوار فولاذي رفيع.",
+          "description": "أقل، لكن أفضل. علبة فضية بقطر 38 مم، ميناء أسود منتصف الليل نظيف بدون ازدحام، وسوار رفيع الحلقات. ساعة يومية تناسب كل شيء."
+        }
+      },
+      "inStock": false,
+      "featured": false,
+      "createdAt": "2025-12-20"
+    },
+    {
+      "id": "bracelet-heritage",
+      "name": "Heritage Leather Bracelet",
+      "category": "accessory",
+      "price": 349,
+      "shortDescription": "Hand-stitched full-grain leather bracelet with a brushed gold clasp.",
+      "description": "Full-grain leather, hand-stitched in saddle style and finished with a brushed gold clasp. Softens and darkens with wear — no two bracelets age the same way.",
+      "images": [
+        "images/products/acc-bracelet-1.svg",
+        "images/products/acc-bracelet-2.svg",
+        "images/products/acc-bracelet-3.svg"
+      ],
+      "localized": {
+        "fr": {
+          "name": "Bracelet Heritage cuir",
+          "shortDescription": "Bracelet en cuir pleine fleur cousu main, fermoir doré brossé.",
+          "description": "Cuir pleine fleur, cousu main en point sellier et fini par un fermoir doré brossé. Il s'assouplit et fonce avec le porté — aucun bracelet ne vieillit comme un autre."
+        },
+        "ar": {
+          "name": "سوار هيريتاج الجلدي",
+          "shortDescription": "سوار جلد طبيعي كامل الحبيبات مخيّط باليد مع قفل ذهبي مصقول.",
+          "description": "جلد طبيعي كامل الحبيبات، مخيّط باليد بخياطة السرج ومُنهى بقفل ذهبي مصقول. يلين ويغمق مع الاستعمال — لا يوجد سواران يشيخان بنفس الطريقة."
+        }
+      },
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2026-01-06"
+    },
+    {
+      "id": "lunettes-atlas",
+      "name": "Lunettes Atlas",
+      "category": "accessory",
+      "price": 449,
+      "shortDescription": "Hand-polished acetate frames with gold-core temples and UV400 lenses.",
+      "description": "Italian acetate frames polished by hand, gold-core temples and full UV400 protection. Includes a leather case and microfibre cloth. Timeless shape, serious build quality.",
+      "images": [
+        "images/products/acc-lunettes-1.svg",
+        "images/products/acc-lunettes-2.svg",
+        "images/products/acc-lunettes-3.svg"
+      ],
+      "localized": {
+        "fr": {
+          "name": "Lunettes Atlas",
+          "shortDescription": "Monture acétate polie main, branches âme dorée et verres UV400.",
+          "description": "Monture en acétate italien polie à la main, branches à âme dorée et protection UV400 complète. Étui en cuir et chiffon microfibre inclus. Forme intemporelle, qualité sérieuse."
+        },
+        "ar": {
+          "name": "نظارات أطلس",
+          "shortDescription": "إطار أسيتات مصقول باليد، أذرع بقلب ذهبي وعدسات UV400.",
+          "description": "إطارات أسيتات إيطالية مصقولة باليد، أذرع بقلب ذهبي وحماية كاملة UV400. تشمل علبة جلدية وقماش ميكروفايبر. شكل خالد وجودة بناء ممتازة."
+        }
+      },
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2026-01-03"
+    },
+    {
+      "id": "coffret-mhr",
+      "name": "Coffret MHR Gift Set",
+      "category": "accessory",
+      "price": 599,
+      "shortDescription": "Navy gift box with leather travel roll, polishing cloth and care card.",
+      "description": "The complete MHR presentation set: a deep-navy rigid gift box, a padded leather travel roll for two watches, a gold-edged polishing cloth and a hand-written care card. Ready to give, ready to keep.",
+      "images": [
+        "images/products/acc-coffret-1.svg",
+        "images/products/acc-coffret-2.svg",
+        "images/products/acc-coffret-3.svg"
+      ],
+      "localized": {
+        "fr": {
+          "name": "Coffret cadeau MHR",
+          "shortDescription": "Écrin bleu marine, rouleau de voyage cuir, chiffon de polissage et carte d'entretien.",
+          "description": "Le coffret de présentation MHR complet : écrin rigide bleu marine, rouleau de voyage en cuir rembourré pour deux montres, chiffon de polissage bordé d'or et carte d'entretien manuscrite. Prêt à offrir, prêt à garder."
+        },
+        "ar": {
+          "name": "علبة هدية MHR",
+          "shortDescription": "علبة هدية كحلية، لفافة سفر جلدية، قماش تلميع وبطاقة عناية.",
+          "description": "مجموعة التقديم الكاملة من MHR: علبة هدية صلبة كحلية عميقة، لفافة سفر جلدية مبطنة لساعتين، قماش تلميع بحافة ذهبية وبطاقة عناية مكتوبة بخط اليد. جاهزة للإهداء، وجاهزة للاحتفاظ."
+        }
+      },
+      "inStock": true,
+      "featured": true,
+      "createdAt": "2025-12-30"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Lunettes Atlas sunglasses â€” placeholder photo">
+<defs>
+<linearGradient id="bgGrad" x1="0" y1="0" x2="0.6" y2="1">
+<stop offset="0" stop-color="#12264f"/><stop offset="0.55" stop-color="#0B1B3A"/><stop offset="1" stop-color="#070d1d"/>
+</linearGradient>
+<radialGradient id="dialGrad" cx="0.38" cy="0.34" r="0.85">
+<stop offset="0" stop-color="#12264f"/><stop offset="1" stop-color="#0B1B3A"/>
+</radialGradient>
+<linearGradient id="caseGrad" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3a352c"/><stop offset="0.5" stop-color="#17140f"/><stop offset="1" stop-color="#3a352c"/>
+</linearGradient>
+<linearGradient id="strapGrad" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#17140f"/><stop offset="0.5" stop-color="#2c2822"/><stop offset="1" stop-color="#17140f"/>
+</linearGradient>
+<radialGradient id="glowGrad" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#C9A24B" stop-opacity="0.30"/><stop offset="0.6" stop-color="#C9A24B" stop-opacity="0.10"/><stop offset="1" stop-color="#C9A24B" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="900" height="1100" fill="url(#bgGrad)"/>
+<circle cx="450" cy="555" r="330" fill="url(#glowGrad)"/><circle cx="450" cy="555" r="272" fill="none" stroke="#C9A24B" stroke-opacity="0.45" stroke-width="1.5"/><circle cx="450" cy="555" r="290" fill="none" stroke="#C9A24B" stroke-opacity="0.16" stroke-width="1"/>
+<g transform="translate(450 555)"><ellipse cx="0" cy="170" rx="370" ry="38" fill="#000000" opacity="0.35"/><path d="M-330 -40 L-415 -120" stroke="#26221e" stroke-width="16" stroke-linecap="round" fill="none"/><path d="M330 -40 L415 -120" stroke="#26221e" stroke-width="16" stroke-linecap="round" fill="none"/><path d="M-72 -58 Q0 -92 72 -58" stroke="#26221e" stroke-width="16" fill="none" stroke-linecap="round"/><rect x="-332" y="-104" width="260" height="208" rx="64" fill="#9fb6c9" fill-opacity="0.30" stroke="#26221e" stroke-width="15"/><rect x="72" y="-104" width="260" height="208" rx="64" fill="#9fb6c9" fill-opacity="0.30" stroke="#26221e" stroke-width="15"/><path d="M-290 70 L-190 -70" stroke="#ffffff" stroke-opacity="0.35" stroke-width="16" stroke-linecap="round"/><path d="M114 70 L214 -70" stroke="#ffffff" stroke-opacity="0.35" stroke-width="16" stroke-linecap="round"/><circle cx="-318" cy="-72" r="9" fill="#C9A24B"/><circle cx="318" cy="-72" r="9" fill="#C9A24B"/><circle cx="-86" cy="-72" r="8" fill="#C9A24B"/><circle cx="86" cy="-72" r="8" fill="#C9A24B"/><ellipse cx="-52" cy="6" rx="11" ry="20" fill="#C9A24B" opacity="0.85"/><ellipse cx="52" cy="6" rx="11" ry="20" fill="#C9A24B" opacity="0.85"/></g>
+<rect x="14" y="14" width="872" height="1072" fill="none" stroke="#C9A24B" stroke-opacity="0.20" stroke-width="1.5"/>
+</svg>
